@@ -1,0 +1,1 @@
+{"name":"public-site-release-audit","version":"0.1.0","private":false,"type":"module","description":"Configurable HTTP release audit for public websites.","scripts":{"test":"node --test"},"license":"MIT","engines":{"node":">=20"}}
